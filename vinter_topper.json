@@ -141,34 +141,43 @@
   {
     "id": "buren",
     "navn": "Buren",
-    "fil": "2026_04_12.gpx",
+    "fil": "2026_12_13.gpx",
     "video": [
       {
-        "url": "https://www.instagram.com/p/DTVY5yfCDfU/",
-        "tittel": "Spor 2",
-        "spor": "Spor 2"
-      },
-      {
-        "url": "https://www.instagram.com/p/DXCQalhiPgX/",
+        "url": "https://www.instagram.com/p/Dg5_CMho9cQ/",
         "tittel": "Hovedspor",
         "spor": "Hovedspor"
       },
       {
-        "url": "https://www.instagram.com/p/C5b3I2UsTb0/",
+        "url": "https://www.strava.com/activities/21331515452",
+        "tittel": "Se Strava-aktivitet – Hovedspor",
+        "spor": "Hovedspor"
+      },
+      {
+        "url": "https://maps.suunto.com/move/larsgimse/6b1e9793bc883051f7c1da9e",
+        "tittel": "Se Suunto-aktivitet – Hovedspor",
+        "spor": "Hovedspor"
+      },
+      {
+        "url": "https://www.instagram.com/p/DXCQalhiPgX/",
+        "tittel": "Spor 2",
+        "spor": "Spor 2"
+      },
+      {
+        "url": "https://www.instagram.com/p/DTVY5yfCDfU/",
         "tittel": "Spor 3",
-        "dato": "2024_04_06",
         "spor": "Spor 3"
       }
     ],
     "ekstraSpor": [
       {
-        "fil": "2026_01_10.gpx",
+        "fil": "2026_04_12.gpx",
         "tittel": "Spor 2",
         "farge": "#5c6bc0"
       },
       {
+        "fil": "2026_01_10.gpx",
         "tittel": "Spor 3",
-        "fil": "2024_04_05.gpx",
         "farge": "#4caf50"
       }
     ],
